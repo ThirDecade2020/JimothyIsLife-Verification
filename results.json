@@ -1,0 +1,21 @@
+{
+  "snapshot_sha256": "4b08d87da0c6525b809f891a7145aada21a8b23b4b97b94978f8e10017f3555e",
+  "reported_external": {
+    "total": 62,
+    "active": 0,
+    "complete": 62,
+    "last_activity_at": 1798293300724
+  },
+  "matches": 50,
+  "completion_reasons": {
+    "commit_timeout": 9,
+    "played": 33,
+    "reveal_timeout": 8
+  },
+  "commitments": 502,
+  "seeded_boards": 251,
+  "generations": 1998,
+  "rounds": 251,
+  "terminal_boards": 42,
+  "status": "PASS"
+}
