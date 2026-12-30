@@ -1,0 +1,3 @@
+PASS: modified commitment rejected: ValueError: 638a3a0c-466b-4ee5-ab45-7894ac87d220 round 1 red commitment mismatch
+PASS: modified trajectory rejected: ValueError: 638a3a0c-466b-4ee5-ab45-7894ac87d220 round 1 tick 1 mismatch
+PASS: modified seeded_board rejected: ValueError: 638a3a0c-466b-4ee5-ab45-7894ac87d220 round 1 seeded board mismatch
